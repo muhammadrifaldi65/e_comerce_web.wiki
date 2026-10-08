@@ -63,5 +63,5 @@ flowchart LR
 
 ---
 
-<p align="center"><i>Tugas oleh: (nama kelompok) · 2026</i></p>
+<p align="center"><i>Tugas oleh: Kelompok 1 · 2026</i></p>
 
